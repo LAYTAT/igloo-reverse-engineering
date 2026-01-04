@@ -52,7 +52,27 @@ SDF textures for text rendering - enables glitch/scramble effects without DOM re
 - [Three.js](https://threejs.org)
 - [Threlte (Svelte + Three.js)](https://threlte.xyz)
 - [GSAP ScrollTrigger](https://greensock.com/scrolltrigger)
+- [Vite](https://vitejs.dev)
+
+## Development
+
+Prerequisites: Node.js (v18+)
+
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+2. Run development server:
+   ```bash
+   npm run dev
+   ```
+
+3. Build for production:
+   ```bash
+   npm run build
+   ```
 
 ## License
 
-This project is for educational/research purposes only.
+This project is for educational and learning purposes only. All credit and compliments for the original design and engineering go to the original creators at Abeto and Bureaux.

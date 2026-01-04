@@ -47,7 +47,11 @@ The Igloo Inc landing page is an immersive 3D WebGL experience serving as the pa
 
 ## Network Analysis TODO
 
-- [ ] Identify loaded assets (glTF, textures, audio)
-- [ ] Analyze shader chunks in JS bundles
-- [ ] Map scroll positions to scene states
-- [ ] Document API calls if any
+## Network + Bundle Findings
+
+See `analysis/NETWORK.md` for asset inventory, scene flow, and shader/post-processing notes extracted from `App3D-a4499465.js`.
+
+## Remaining TODO
+
+- [ ] Map scroll positions to scene states (exact progress thresholds)
+- [ ] Document any API calls or analytics
